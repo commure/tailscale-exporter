@@ -10,7 +10,7 @@ on:
 
 jobs:
   publish:
-    runs-on: ubuntu-latest
+    runs-on: commure-rops-4c8g
     name: Publish dashboards
     permissions:
       contents: read

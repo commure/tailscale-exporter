@@ -14,7 +14,7 @@ permissions:
 jobs:
   enable-automerge:
     name: Enable auto-merge
-    runs-on: ubuntu-latest
+    runs-on: commure-rops-4c8g
     if: github.event.pull_request.user.login == 'dependabot[bot]'
     steps:
       - name: Fetch Dependabot metadata
